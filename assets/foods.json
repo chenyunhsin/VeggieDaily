@@ -1,0 +1,827 @@
+[
+  {
+    "name": "蓮藕",
+    "season": [
+      "winter",
+      "summer"
+    ],
+    "type": "vegetable",
+    "message": "保持心中的鮮活感，就像蓮藕一般，即使平凡，也有自己的獨特美麗。",
+    "benefits": "低熱量、高纖維，適合日常養生與維持體重。"
+  },
+  {
+    "name": "青椒",
+    "season": [
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "type": "vegetable",
+    "message": "像青椒一樣，溫柔而堅韌，提醒自己在生活中保持耐心和積極，每一步都是進步。",
+    "benefits": "含豐富維生素與礦物質，有助於增強骨骼與牙齒健康。"
+  },
+  {
+    "name": "黑木耳",
+    "season": [
+      "spring"
+    ],
+    "type": "mushroom",
+    "message": "保持心中的鮮活感，就像黑木耳一般，即使平凡，也有自己的獨特美麗。",
+    "benefits": "富含β-葡聚醣，有助於調節免疫功能與增強抵抗力。"
+  },
+  {
+    "name": "杏鮑菇",
+    "season": [
+      "spring",
+      "autumn",
+      "winter",
+      "summer"
+    ],
+    "type": "mushroom",
+    "message": "像杏鮑菇一樣，溫柔而堅韌，提醒自己在生活中保持耐心和積極，每一步都是進步。",
+    "benefits": "富含β-葡聚醣，有助於調節免疫功能與增強抵抗力。"
+  },
+  {
+    "name": "甜豆",
+    "season": [
+      "summer"
+    ],
+    "type": "vegetable",
+    "message": "今天就像甜豆一樣，無論環境如何，都能保持自己的節奏和生命力，慢慢茁壯成長。",
+    "benefits": "富含植物化學物質，有助於抗炎和促進新陳代謝。"
+  },
+  {
+    "name": "竹蓀",
+    "season": [
+      "spring",
+      "winter",
+      "summer",
+      "autumn"
+    ],
+    "type": "mushroom",
+    "message": "保持心中的鮮活感，就像竹蓀一般，即使平凡，也有自己的獨特美麗。",
+    "benefits": "含有多種維生素與礦物質，有助於維持身體平衡與健康。"
+  },
+  {
+    "name": "玉米筍",
+    "season": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "type": "vegetable",
+    "message": "今天就像玉米筍一樣，無論環境如何，都能保持自己的節奏和生命力，慢慢茁壯成長。",
+    "benefits": "富含礦物質與抗氧化物，有助於維持心血管健康。"
+  },
+  {
+    "name": "蘿蔔葉",
+    "season": [
+      "spring",
+      "autumn"
+    ],
+    "type": "vegetable",
+    "message": "像蘿蔔葉一樣，每一刻都是新的開始，即使微小，也能帶來滿滿的希望與活力。",
+    "benefits": "富含植物化學物質，有助於抗炎和促進新陳代謝。"
+  },
+  {
+    "name": "紅蘿蔔",
+    "season": [
+      "spring"
+    ],
+    "type": "vegetable",
+    "message": "今天也給自己一點照顧，像紅蘿蔔般安穩地吸收養分，慢慢散發光彩與力量。",
+    "benefits": "含豐富維生素與礦物質，有助於增強骨骼與牙齒健康。"
+  },
+  {
+    "name": "洋菇",
+    "season": [
+      "winter",
+      "summer",
+      "spring",
+      "autumn"
+    ],
+    "type": "mushroom",
+    "message": "保持心中的鮮活感，就像洋菇一般，即使平凡，也有自己的獨特美麗。",
+    "benefits": "含多醣體與微量元素，有助於提升體力與抗疲勞。"
+  },
+  {
+    "name": "胡蘿蔔葉",
+    "season": [
+      "autumn",
+      "summer",
+      "spring"
+    ],
+    "type": "vegetable",
+    "message": "今天就像胡蘿蔔葉一樣，無論環境如何，都能保持自己的節奏和生命力，慢慢茁壯成長。",
+    "benefits": "低熱量、高纖維，適合日常養生與維持體重。"
+  },
+  {
+    "name": "松茸",
+    "season": [
+      "summer",
+      "spring"
+    ],
+    "type": "mushroom",
+    "message": "今天也給自己一點照顧，像松茸般安穩地吸收養分，慢慢散發光彩與力量。",
+    "benefits": "含有多種維生素與礦物質，有助於維持身體平衡與健康。"
+  },
+  {
+    "name": "小黃瓜",
+    "season": [
+      "summer",
+      "autumn",
+      "winter",
+      "spring"
+    ],
+    "type": "vegetable",
+    "message": "今天也給自己一點照顧，像小黃瓜般安穩地吸收養分，慢慢散發光彩與力量。",
+    "benefits": "含豐富維生素與礦物質，有助於增強骨骼與牙齒健康。"
+  },
+  {
+    "name": "金針菇",
+    "season": [
+      "autumn",
+      "spring",
+      "summer",
+      "winter"
+    ],
+    "type": "mushroom",
+    "message": "像金針菇一樣，每一刻都是新的開始，即使微小，也能帶來滿滿的希望與活力。",
+    "benefits": "含有多種維生素與礦物質，有助於維持身體平衡與健康。"
+  },
+  {
+    "name": "秀珍菇絲",
+    "season": [
+      "spring"
+    ],
+    "type": "mushroom",
+    "message": "保持心中的鮮活感，就像秀珍菇絲一般，即使平凡，也有自己的獨特美麗。",
+    "benefits": "含有多種維生素與礦物質，有助於維持身體平衡與健康。"
+  },
+  {
+    "name": "香菇",
+    "season": [
+      "winter",
+      "summer"
+    ],
+    "type": "mushroom",
+    "message": "今天就像香菇一樣，無論環境如何，都能保持自己的節奏和生命力，慢慢茁壯成長。",
+    "benefits": "含有多種維生素與礦物質，有助於維持身體平衡與健康。"
+  },
+  {
+    "name": "平菇",
+    "season": [
+      "summer",
+      "autumn"
+    ],
+    "type": "mushroom",
+    "message": "像平菇一樣，每一刻都是新的開始，即使微小，也能帶來滿滿的希望與活力。",
+    "benefits": "含多醣體與微量元素，有助於提升體力與抗疲勞。"
+  },
+  {
+    "name": "滑子菇",
+    "season": [
+      "summer",
+      "winter",
+      "spring",
+      "autumn"
+    ],
+    "type": "mushroom",
+    "message": "今天就像滑子菇一樣，無論環境如何，都能保持自己的節奏和生命力，慢慢茁壯成長。",
+    "benefits": "富含膳食纖維與蛋白質，有助於免疫力和腸道健康。"
+  },
+  {
+    "name": "絲瓜",
+    "season": [
+      "winter",
+      "summer",
+      "spring",
+      "autumn"
+    ],
+    "type": "vegetable",
+    "message": "今天就像絲瓜一樣，無論環境如何，都能保持自己的節奏和生命力，慢慢茁壯成長。",
+    "benefits": "富含維生素C與膳食纖維，有助於增強免疫力和促進消化。"
+  },
+  {
+    "name": "黃甜椒",
+    "season": [
+      "spring",
+      "summer",
+      "winter"
+    ],
+    "type": "vegetable",
+    "message": "像黃甜椒一樣，溫柔而堅韌，提醒自己在生活中保持耐心和積極，每一步都是進步。",
+    "benefits": "富含礦物質與抗氧化物，有助於維持心血管健康。"
+  },
+  {
+    "name": "白蘿蔔",
+    "season": [
+      "summer"
+    ],
+    "type": "vegetable",
+    "message": "保持心中的鮮活感，就像白蘿蔔一般，即使平凡，也有自己的獨特美麗。",
+    "benefits": "富含植物化學物質，有助於抗炎和促進新陳代謝。"
+  },
+  {
+    "name": "青甜椒",
+    "season": [
+      "winter",
+      "autumn",
+      "spring"
+    ],
+    "type": "vegetable",
+    "message": "保持心中的鮮活感，就像青甜椒一般，即使平凡，也有自己的獨特美麗。",
+    "benefits": "含豐富維生素與礦物質，有助於增強骨骼與牙齒健康。"
+  },
+  {
+    "name": "芹菜",
+    "season": [
+      "winter",
+      "spring"
+    ],
+    "type": "vegetable",
+    "message": "像芹菜一樣，每一刻都是新的開始，即使微小，也能帶來滿滿的希望與活力。",
+    "benefits": "富含維生素C與膳食纖維，有助於增強免疫力和促進消化。"
+  },
+  {
+    "name": "青花椰",
+    "season": [
+      "winter",
+      "autumn"
+    ],
+    "type": "vegetable",
+    "message": "像青花椰一樣，每一刻都是新的開始，即使微小，也能帶來滿滿的希望與活力。",
+    "benefits": "富含維生素C與膳食纖維，有助於增強免疫力和促進消化。"
+  },
+  {
+    "name": "洋薊",
+    "season": [
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "type": "vegetable",
+    "message": "保持心中的鮮活感，就像洋薊一般，即使平凡，也有自己的獨特美麗。",
+    "benefits": "含豐富維生素與礦物質，有助於增強骨骼與牙齒健康。"
+  },
+  {
+    "name": "豆苗",
+    "season": [
+      "summer"
+    ],
+    "type": "vegetable",
+    "message": "保持心中的鮮活感，就像豆苗一般，即使平凡，也有自己的獨特美麗。",
+    "benefits": "富含礦物質與抗氧化物，有助於維持心血管健康。"
+  },
+  {
+    "name": "茼蒿",
+    "season": [
+      "spring",
+      "summer"
+    ],
+    "type": "vegetable",
+    "message": "今天也給自己一點照顧，像茼蒿般安穩地吸收養分，慢慢散發光彩與力量。",
+    "benefits": "低熱量、高纖維，適合日常養生與維持體重。"
+  },
+  {
+    "name": "秀珍菇",
+    "season": [
+      "autumn"
+    ],
+    "type": "mushroom",
+    "message": "今天也給自己一點照顧，像秀珍菇般安穩地吸收養分，慢慢散發光彩與力量。",
+    "benefits": "富含β-葡聚醣，有助於調節免疫功能與增強抵抗力。"
+  },
+  {
+    "name": "冬菇",
+    "season": [
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "type": "mushroom",
+    "message": "今天就像冬菇一樣，無論環境如何，都能保持自己的節奏和生命力，慢慢茁壯成長。",
+    "benefits": "含有多種維生素與礦物質，有助於維持身體平衡與健康。"
+  },
+  {
+    "name": "苦瓜",
+    "season": [
+      "autumn",
+      "winter"
+    ],
+    "type": "vegetable",
+    "message": "保持心中的鮮活感，就像苦瓜一般，即使平凡，也有自己的獨特美麗。",
+    "benefits": "富含植物化學物質，有助於抗炎和促進新陳代謝。"
+  },
+  {
+    "name": "番茄",
+    "season": [
+      "summer"
+    ],
+    "type": "vegetable",
+    "message": "今天也給自己一點照顧，像番茄般安穩地吸收養分，慢慢散發光彩與力量。",
+    "benefits": "富含植物化學物質，有助於抗炎和促進新陳代謝。"
+  },
+  {
+    "name": "紅甜椒",
+    "season": [
+      "winter",
+      "autumn",
+      "spring"
+    ],
+    "type": "vegetable",
+    "message": "像紅甜椒一樣，溫柔而堅韌，提醒自己在生活中保持耐心和積極，每一步都是進步。",
+    "benefits": "富含植物化學物質，有助於抗炎和促進新陳代謝。"
+  },
+  {
+    "name": "猴頭菇",
+    "season": [
+      "summer",
+      "spring",
+      "autumn"
+    ],
+    "type": "mushroom",
+    "message": "今天就像猴頭菇一樣，無論環境如何，都能保持自己的節奏和生命力，慢慢茁壯成長。",
+    "benefits": "含多醣體與微量元素，有助於提升體力與抗疲勞。"
+  },
+  {
+    "name": "雞油菇",
+    "season": [
+      "winter",
+      "spring"
+    ],
+    "type": "mushroom",
+    "message": "保持心中的鮮活感，就像雞油菇一般，即使平凡，也有自己的獨特美麗。",
+    "benefits": "含有多種維生素與礦物質，有助於維持身體平衡與健康。"
+  },
+  {
+    "name": "羊肚菌",
+    "season": [
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "type": "mushroom",
+    "message": "像羊肚菌一樣，溫柔而堅韌，提醒自己在生活中保持耐心和積極，每一步都是進步。",
+    "benefits": "含多醣體與微量元素，有助於提升體力與抗疲勞。"
+  },
+  {
+    "name": "牛肝菌",
+    "season": [
+      "summer",
+      "spring",
+      "winter"
+    ],
+    "type": "mushroom",
+    "message": "像牛肝菌一樣，每一刻都是新的開始，即使微小，也能帶來滿滿的希望與活力。",
+    "benefits": "富含膳食纖維與蛋白質，有助於免疫力和腸道健康。"
+  },
+  {
+    "name": "番茄葉",
+    "season": [
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "type": "vegetable",
+    "message": "像番茄葉一樣，溫柔而堅韌，提醒自己在生活中保持耐心和積極，每一步都是進步。",
+    "benefits": "富含植物化學物質，有助於抗炎和促進新陳代謝。"
+  },
+  {
+    "name": "杏鮑菇絲",
+    "season": [
+      "autumn",
+      "winter",
+      "summer"
+    ],
+    "type": "mushroom",
+    "message": "像杏鮑菇絲一樣，每一刻都是新的開始，即使微小，也能帶來滿滿的希望與活力。",
+    "benefits": "低熱量且富含抗氧化物，有助於心血管保養。"
+  },
+  {
+    "name": "胡瓜",
+    "season": [
+      "spring",
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "type": "vegetable",
+    "message": "像胡瓜一樣，溫柔而堅韌，提醒自己在生活中保持耐心和積極，每一步都是進步。",
+    "benefits": "富含維生素C與膳食纖維，有助於增強免疫力和促進消化。"
+  },
+  {
+    "name": "猴頭菇絲",
+    "season": [
+      "summer",
+      "spring"
+    ],
+    "type": "mushroom",
+    "message": "像猴頭菇絲一樣，每一刻都是新的開始，即使微小，也能帶來滿滿的希望與活力。",
+    "benefits": "含有多種維生素與礦物質，有助於維持身體平衡與健康。"
+  },
+  {
+    "name": "紅莧菜",
+    "season": [
+      "spring"
+    ],
+    "type": "vegetable",
+    "message": "像紅莧菜一樣，每一刻都是新的開始，即使微小，也能帶來滿滿的希望與活力。",
+    "benefits": "含豐富維生素與礦物質，有助於增強骨骼與牙齒健康。"
+  },
+  {
+    "name": "南瓜",
+    "season": [
+      "spring",
+      "winter",
+      "autumn"
+    ],
+    "type": "vegetable",
+    "message": "今天也給自己一點照顧，像南瓜般安穩地吸收養分，慢慢散發光彩與力量。",
+    "benefits": "富含礦物質與抗氧化物，有助於維持心血管健康。"
+  },
+  {
+    "name": "雞腿菇絲",
+    "season": [
+      "winter"
+    ],
+    "type": "mushroom",
+    "message": "保持心中的鮮活感，就像雞腿菇絲一般，即使平凡，也有自己的獨特美麗。",
+    "benefits": "富含β-葡聚醣，有助於調節免疫功能與增強抵抗力。"
+  },
+  {
+    "name": "球芽甘藍",
+    "season": [
+      "winter",
+      "spring",
+      "summer"
+    ],
+    "type": "vegetable",
+    "message": "保持心中的鮮活感，就像球芽甘藍一般，即使平凡，也有自己的獨特美麗。",
+    "benefits": "富含植物化學物質，有助於抗炎和促進新陳代謝。"
+  },
+  {
+    "name": "草菇王",
+    "season": [
+      "autumn",
+      "spring",
+      "summer",
+      "winter"
+    ],
+    "type": "mushroom",
+    "message": "保持心中的鮮活感，就像草菇王一般，即使平凡，也有自己的獨特美麗。",
+    "benefits": "含多醣體與微量元素，有助於提升體力與抗疲勞。"
+  },
+  {
+    "name": "四季豆",
+    "season": [
+      "spring",
+      "winter"
+    ],
+    "type": "vegetable",
+    "message": "像四季豆一樣，溫柔而堅韌，提醒自己在生活中保持耐心和積極，每一步都是進步。",
+    "benefits": "含豐富維生素與礦物質，有助於增強骨骼與牙齒健康。"
+  },
+  {
+    "name": "靈芝菇",
+    "season": [
+      "winter",
+      "autumn",
+      "spring"
+    ],
+    "type": "mushroom",
+    "message": "保持心中的鮮活感，就像靈芝菇一般，即使平凡，也有自己的獨特美麗。",
+    "benefits": "富含β-葡聚醣，有助於調節免疫功能與增強抵抗力。"
+  },
+  {
+    "name": "菠菜",
+    "season": [
+      "autumn",
+      "summer",
+      "winter"
+    ],
+    "type": "vegetable",
+    "message": "像菠菜一樣，溫柔而堅韌，提醒自己在生活中保持耐心和積極，每一步都是進步。",
+    "benefits": "富含礦物質與抗氧化物，有助於維持心血管健康。"
+  },
+  {
+    "name": "金絲菇",
+    "season": [
+      "winter",
+      "summer"
+    ],
+    "type": "mushroom",
+    "message": "今天也給自己一點照顧，像金絲菇般安穩地吸收養分，慢慢散發光彩與力量。",
+    "benefits": "低熱量且富含抗氧化物，有助於心血管保養。"
+  },
+  {
+    "name": "椎茸",
+    "season": [
+      "summer",
+      "spring",
+      "autumn"
+    ],
+    "type": "mushroom",
+    "message": "像椎茸一樣，每一刻都是新的開始，即使微小，也能帶來滿滿的希望與活力。",
+    "benefits": "含有多種維生素與礦物質，有助於維持身體平衡與健康。"
+  },
+  {
+    "name": "蟹味菇",
+    "season": [
+      "winter"
+    ],
+    "type": "mushroom",
+    "message": "像蟹味菇一樣，溫柔而堅韌，提醒自己在生活中保持耐心和積極，每一步都是進步。",
+    "benefits": "富含膳食纖維與蛋白質，有助於免疫力和腸道健康。"
+  },
+  {
+    "name": "菊苣",
+    "season": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "type": "vegetable",
+    "message": "像菊苣一樣，溫柔而堅韌，提醒自己在生活中保持耐心和積極，每一步都是進步。",
+    "benefits": "低熱量、高纖維，適合日常養生與維持體重。"
+  },
+  {
+    "name": "雞腿菇",
+    "season": [
+      "autumn",
+      "spring",
+      "summer",
+      "winter"
+    ],
+    "type": "mushroom",
+    "message": "今天就像雞腿菇一樣，無論環境如何，都能保持自己的節奏和生命力，慢慢茁壯成長。",
+    "benefits": "含多醣體與微量元素，有助於提升體力與抗疲勞。"
+  },
+  {
+    "name": "洋蔥苗",
+    "season": [
+      "summer",
+      "spring"
+    ],
+    "type": "vegetable",
+    "message": "像洋蔥苗一樣，每一刻都是新的開始，即使微小，也能帶來滿滿的希望與活力。",
+    "benefits": "富含礦物質與抗氧化物，有助於維持心血管健康。"
+  },
+  {
+    "name": "地瓜葉",
+    "season": [
+      "autumn",
+      "winter",
+      "spring",
+      "summer"
+    ],
+    "type": "vegetable",
+    "message": "今天也給自己一點照顧，像地瓜葉般安穩地吸收養分，慢慢散發光彩與力量。",
+    "benefits": "低熱量、高纖維，適合日常養生與維持體重。"
+  },
+  {
+    "name": "南瓜葉",
+    "season": [
+      "winter",
+      "autumn",
+      "spring"
+    ],
+    "type": "vegetable",
+    "message": "今天就像南瓜葉一樣，無論環境如何，都能保持自己的節奏和生命力，慢慢茁壯成長。",
+    "benefits": "富含維生素C與膳食纖維，有助於增強免疫力和促進消化。"
+  },
+  {
+    "name": "菜心",
+    "season": [
+      "autumn",
+      "spring",
+      "winter"
+    ],
+    "type": "vegetable",
+    "message": "今天就像菜心一樣，無論環境如何，都能保持自己的節奏和生命力，慢慢茁壯成長。",
+    "benefits": "富含維生素C與膳食纖維，有助於增強免疫力和促進消化。"
+  },
+  {
+    "name": "芥菜",
+    "season": [
+      "autumn",
+      "summer",
+      "spring",
+      "winter"
+    ],
+    "type": "vegetable",
+    "message": "今天也給自己一點照顧，像芥菜般安穩地吸收養分，慢慢散發光彩與力量。",
+    "benefits": "低熱量、高纖維，適合日常養生與維持體重。"
+  },
+  {
+    "name": "鴻喜菇",
+    "season": [
+      "autumn",
+      "spring",
+      "winter",
+      "summer"
+    ],
+    "type": "mushroom",
+    "message": "保持心中的鮮活感，就像鴻喜菇一般，即使平凡，也有自己的獨特美麗。",
+    "benefits": "低熱量且富含抗氧化物，有助於心血管保養。"
+  },
+  {
+    "name": "紅鳳菜",
+    "season": [
+      "autumn",
+      "spring"
+    ],
+    "type": "vegetable",
+    "message": "像紅鳳菜一樣，每一刻都是新的開始，即使微小，也能帶來滿滿的希望與活力。",
+    "benefits": "富含礦物質與抗氧化物，有助於維持心血管健康。"
+  },
+  {
+    "name": "萵苣",
+    "season": [
+      "autumn",
+      "spring",
+      "winter",
+      "summer"
+    ],
+    "type": "vegetable",
+    "message": "保持心中的鮮活感，就像萵苣一般，即使平凡，也有自己的獨特美麗。",
+    "benefits": "富含植物化學物質，有助於抗炎和促進新陳代謝。"
+  },
+  {
+    "name": "茶樹菇",
+    "season": [
+      "summer"
+    ],
+    "type": "mushroom",
+    "message": "保持心中的鮮活感，就像茶樹菇一般，即使平凡，也有自己的獨特美麗。",
+    "benefits": "含有多種維生素與礦物質，有助於維持身體平衡與健康。"
+  },
+  {
+    "name": "韭菜",
+    "season": [
+      "autumn",
+      "summer"
+    ],
+    "type": "vegetable",
+    "message": "像韭菜一樣，溫柔而堅韌，提醒自己在生活中保持耐心和積極，每一步都是進步。",
+    "benefits": "含豐富維生素與礦物質，有助於增強骨骼與牙齒健康。"
+  },
+  {
+    "name": "猴頭王菇",
+    "season": [
+      "winter"
+    ],
+    "type": "mushroom",
+    "message": "像猴頭王菇一樣，每一刻都是新的開始，即使微小，也能帶來滿滿的希望與活力。",
+    "benefits": "含有多種維生素與礦物質，有助於維持身體平衡與健康。"
+  },
+  {
+    "name": "甘藍菜",
+    "season": [
+      "autumn",
+      "summer",
+      "winter"
+    ],
+    "type": "vegetable",
+    "message": "像甘藍菜一樣，每一刻都是新的開始，即使微小，也能帶來滿滿的希望與活力。",
+    "benefits": "含豐富維生素與礦物質，有助於增強骨骼與牙齒健康。"
+  },
+  {
+    "name": "蒜苗",
+    "season": [
+      "winter"
+    ],
+    "type": "vegetable",
+    "message": "保持心中的鮮活感，就像蒜苗一般，即使平凡，也有自己的獨特美麗。",
+    "benefits": "富含礦物質與抗氧化物，有助於維持心血管健康。"
+  },
+  {
+    "name": "黃牛肝菌",
+    "season": [
+      "summer",
+      "autumn"
+    ],
+    "type": "mushroom",
+    "message": "像黃牛肝菌一樣，溫柔而堅韌，提醒自己在生活中保持耐心和積極，每一步都是進步。",
+    "benefits": "低熱量且富含抗氧化物，有助於心血管保養。"
+  },
+  {
+    "name": "芥藍",
+    "season": [
+      "summer",
+      "winter",
+      "spring",
+      "autumn"
+    ],
+    "type": "vegetable",
+    "message": "今天就像芥藍一樣，無論環境如何，都能保持自己的節奏和生命力，慢慢茁壯成長。",
+    "benefits": "含豐富維生素與礦物質，有助於增強骨骼與牙齒健康。"
+  },
+  {
+    "name": "草菇",
+    "season": [
+      "winter"
+    ],
+    "type": "mushroom",
+    "message": "今天也給自己一點照顧，像草菇般安穩地吸收養分，慢慢散發光彩與力量。",
+    "benefits": "富含β-葡聚醣，有助於調節免疫功能與增強抵抗力。"
+  },
+  {
+    "name": "香油菇",
+    "season": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "type": "mushroom",
+    "message": "今天也給自己一點照顧，像香油菇般安穩地吸收養分，慢慢散發光彩與力量。",
+    "benefits": "含多醣體與微量元素，有助於提升體力與抗疲勞。"
+  },
+  {
+    "name": "香椿芽",
+    "season": [
+      "winter",
+      "summer"
+    ],
+    "type": "vegetable",
+    "message": "今天也給自己一點照顧，像香椿芽般安穩地吸收養分，慢慢散發光彩與力量。",
+    "benefits": "低熱量、高纖維，適合日常養生與維持體重。"
+  },
+  {
+    "name": "白玉菇絲",
+    "season": [
+      "winter",
+      "summer",
+      "autumn",
+      "spring"
+    ],
+    "type": "mushroom",
+    "message": "今天也給自己一點照顧，像白玉菇絲般安穩地吸收養分，慢慢散發光彩與力量。",
+    "benefits": "含多醣體與微量元素，有助於提升體力與抗疲勞。"
+  },
+  {
+    "name": "蘆筍",
+    "season": [
+      "winter",
+      "autumn",
+      "spring"
+    ],
+    "type": "vegetable",
+    "message": "今天就像蘆筍一樣，無論環境如何，都能保持自己的節奏和生命力，慢慢茁壯成長。",
+    "benefits": "含豐富維生素與礦物質，有助於增強骨骼與牙齒健康。"
+  },
+  {
+    "name": "白玉菇",
+    "season": [
+      "spring"
+    ],
+    "type": "mushroom",
+    "message": "像白玉菇一樣，溫柔而堅韌，提醒自己在生活中保持耐心和積極，每一步都是進步。",
+    "benefits": "低熱量且富含抗氧化物，有助於心血管保養。"
+  },
+  {
+    "name": "草菇絲",
+    "season": [
+      "summer",
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "type": "mushroom",
+    "message": "今天也給自己一點照顧，像草菇絲般安穩地吸收養分，慢慢散發光彩與力量。",
+    "benefits": "富含β-葡聚醣，有助於調節免疫功能與增強抵抗力。"
+  },
+  {
+    "name": "香菇絲",
+    "season": [
+      "autumn",
+      "spring",
+      "summer",
+      "winter"
+    ],
+    "type": "mushroom",
+    "message": "保持心中的鮮活感，就像香菇絲一般，即使平凡，也有自己的獨特美麗。",
+    "benefits": "含有多種維生素與礦物質，有助於維持身體平衡與健康。"
+  },
+  {
+    "name": "花椰菜",
+    "season": [
+      "autumn",
+      "winter",
+      "spring"
+    ],
+    "type": "vegetable",
+    "message": "像花椰菜一樣，溫柔而堅韌，提醒自己在生活中保持耐心和積極，每一步都是進步。",
+    "benefits": "富含礦物質與抗氧化物，有助於維持心血管健康。"
+  },
+  {
+    "name": "銀耳",
+    "season": [
+      "spring"
+    ],
+    "type": "mushroom",
+    "message": "保持心中的鮮活感，就像銀耳一般，即使平凡，也有自己的獨特美麗。",
+    "benefits": "含多醣體與微量元素，有助於提升體力與抗疲勞。"
+  }
+]
